@@ -62,6 +62,25 @@ Run the seven scripts one at a time, from the repository root, in this order:
 A clean-environment reproduction (7/7 reproduced; only timing lines differ) is documented in
 `reproducao/REPRODUCAO_L1.md`, with logs.
 
+**One-command check for referees.** `verifica_tudo.py` (repository root) checks that the proof
+scripts are byte-identical to the archived versions (Git blob ids, no git needed), runs the seven
+scripts in order and compares each final `RESULTADO:` line with the archived one, and then runs the
+supplementary experiment D1. The scripts overwrite `resultados/`, so use a fresh copy.
+
+```
+python verifica_tudo.py                    (about 6 minutes)
+python verifica_tudo.py --integrity-only   (a few seconds)
+```
+
+## Supplementary result D1 (not part of the proof)
+
+The PGM is **not** the optimal measurement for this ensemble. For the natural arrangement, the
+diagonal of √G is not constant at each of 26 tested noise levels (certified with Arb ball
+arithmetic, pre-registered protocol). By the criterion of Sasaki et al. (Phys. Rev. A 58, 146
+(1998); see Mochon, Phys. Rev. A 73, 032328 (2006)), the PGM is therefore not optimal at these
+levels. Protocol, script and results: `experimentos/D1_diagonal_sqrtG/`,
+`resultados/D1_diagonal_sqrtG/`.
+
 ## Integrity
 
 This public repository is a snapshot of a private working repository. The seven proof
@@ -75,11 +94,12 @@ cited in the manuscript. See `HISTORICO.md` for the table and the commands to ch
 | `scripts/` | all scripts (Lemma 1 and earlier tests T0–T6b) |
 | `resultados/` | archived outputs |
 | `auditoria/` | pre-registered audit protocols and blind recomputations (including failed and inconclusive attempts) |
-| `experimentos/` | exploratory, pre-registered experiments (E1, E1b: d = 4, 5) |
+| `experimentos/` | pre-registered experiments: E1, E1b (d = 4, 5; exploratory) and D1 (diagonal of √G) |
 | `reproducao/` | clean-environment reproduction (item 7 of the roadmap) |
 | `MAPA_DA_PROVA_L1.md` | roadmap of the proof |
 | `STATUS.md` | full status: what holds, what failed, what is open |
 | `HISTORICO.md` | link between this snapshot and the original commits |
+| `verifica_tudo.py` | one-command integrity check and full rerun, for referees |
 
 Working documents are in Portuguese; the manuscript is in English.
 
@@ -98,7 +118,7 @@ Code: MIT. Text, data and results: CC BY 4.0. See `LICENSE`.
 
 ## Citation
 
-See `CITATION.cff`. A DOI will be added after archiving on Zenodo.
+See `CITATION.cff`. Zenodo DOI (all versions, always resolves to the latest): 10.5281/zenodo.25290850.
 
 ---
 

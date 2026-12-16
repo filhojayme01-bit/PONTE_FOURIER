@@ -2,7 +2,7 @@
 
 **Autor:** Jayme Rodini Filho (ORCID 0009-0001-6018-1507) — ideia e direção da pesquisa
 **Elaboração:** com Claude (Anthropic), sob direção do autor
-**Data:** 01/12/2026 — **revisado em 04/12/2026** (seções 4.1, 4.3, 5 e 10–11; K3 na seção 11; ver seção 7)
+**Data:** 01/12/2026 — **revisado em 04/12/2026** (seções 4.1, 4.3, 5 e 10–11; K3 na seção 11; ver seção 7) e **em 16/12/2026** (seção 7: IA das revisões externas identificada; seções 8 e 11: D1 e item 7)
 
 > **Estado:** Lema 1 completo por prova assistida por computador, registrado no Git e
 > **aguardando auditoria independente**. Ainda **não** foi validado por ninguém que não tenha
@@ -149,7 +149,7 @@ um critério fixado antes de rodar e um commit.
       logo 0 ≤ S_ii ≤ 1 e |S_ij| ≤ 1. Logo não há polo: a singularidade em q = 0 é **removível**, e as entradas
       de √G (e portanto g) são analíticas no disco |q| ≤ r.
     - **Natureza:** argumento analítico escrito por quem produziu a cadeia, completado (passo C
-      e papel de C3–C6) após revisão externa por IA; **não** verificado por script; aguardando
+      e papel de C3–C6) após revisão externa por IA (Gemini); **não** verificado por script; aguardando
       auditoria humana independente (item 4 do roteiro, seção 10).
 - Primeiro termo (tabela exata, 9922e05):
   - classe dominante **(0,1,2,2,3,1)**: g = (2/9)q⁷ + O(q⁸), coeficientes exatos até q¹¹ (b6f7a82);
@@ -351,18 +351,18 @@ e mpmath, este só nas conferências.
 - Antes da entrega do 00de3f2, foi corrigido o raio usado só na conferência M4.
 - No STATUS.md, a linha "Lema 1 completo" citava commits de STATUS por engano. Foi corrigida
   para os hashes desta tabela.
-- 01/12/2026: uma revisão externa por IA apontou que a justificativa da separação das raízes
+- 01/12/2026: uma revisão externa por IA (Gemini) apontou que a justificativa da separação das raízes
   de F (seção 4.2) estava curta demais ("porque cada λ_k ≤ 3"). A justificativa foi escrita por
   completo e marcada como argumento analítico (não verificado por script). **Nenhum script
   nem resultado foi alterado.**
 - 04/12/2026: a justificativa da removibilidade em q = 0 (seção 4.1) usava só a cota
   |(√G)_ij| ≤ 1 no eixo real, o que não basta para excluir singularidade essencial. Foi
   completada em duas etapas: (1) pelo produtor — a e b analíticas (pesos funções de x = q²;
-  3 − λ₁ = O(q²); det G = O(q⁴) por Cauchy–Binet); (2) após **revisão externa por IA** — a
+  3 − λ₁ = O(q²); det G = O(q⁴) por Cauchy–Binet); (2) após **revisão externa por IA (Gemini)** — a
   inversa (G + e₂I)⁻¹ ainda tinha denominador nulo em q = 0; acrescentada a meromorfia (polo de
   ordem ≤ 2, via det(G + e₂I) = (den·q·s)²), depois a qual a cota real exclui o polo; e
   explicitado o papel de C3–C6 nos ramos principais; (3) após uma segunda revisão externa por
-  IA — ramo principal exige valor fora de (−∞, 0] (λ₁: Rouché de C2 em |z − 3| = 1, conferido
+  IA (Gemini) — ramo principal exige valor fora de (−∞, 0] (λ₁: Rouché de C2 em |z − 3| = 1, conferido
   nos dois scripts, dá Re λ₁ > 2; C4 e C5: discos em Re z > 0), extensão da identidade
   det(G + e₂I) = (den·q·s)² ao disco pelo princípio da identidade, e prova em duas linhas da
   cota |S_ij| ≤ 1. Também foi esclarecida a notação p = √b
@@ -374,7 +374,7 @@ e mpmath, este só nas conferências.
   `L1_fraca_certificada.py` (899c022): analiticidade no disco (F1), convergência pela norma de
   Frobenius com o princípio do máximo aplicado a cada entrada c_k (F2), identificação com a raiz
   PSD para p real, ausência dos termos p⁰ e p¹, cota do resto e p₀ = 1/8 (confirmado no
-  relatório do certificado). Uma revisão externa por IA não achou falha estrutural e sugeriu
+  relatório do certificado). Uma revisão externa por IA (Gemini) não achou falha estrutural e sugeriu
   dois ajustes de clareza, aplicados: o coeficiente de p² passou a se chamar α_X (antes c₂, que
   colidia com as entradas c_k de E e com c₂ = σ₂(G) da seção 4.1; renomeado também nas seções
   5, 10 e 11) e foi explicitado que o segmento do centro ao ponto fica dentro da bola na forma
@@ -389,13 +389,22 @@ e mpmath, este só nas conferências.
   Detalhes em `auditoria/COMPARACAO_K3.md`. **Não é auditoria humana.** Nenhum script nem
   resultado da prova foi alterado.
 
+- 16/12/2026: as revisões externas por IA registradas acima (01/12 e 04/12) foram todas feitas
+  pelo **Gemini** (Google); o nome foi acrescentado a cada registro, a pedido do autor. Também foi
+  registrado o experimento D1 (seção 8) e atualizado o item 7 da seção 11 (reprodução feita em
+  14/12/2026). **Nenhum script nem resultado da prova foi alterado.**
+
 ## 8. Limitações (escopo exato)
 
 O resultado vale **somente** para:
 - d = 3 candidatos contíguos, N = 6;
 - **uma cópia** do estado;
 - ruído **gaussiano periodizado** (θ de Jacobi), pesos w ∝ θ²;
-- atacante usando a **medição PGM** (não a medição ótima geral);
+- atacante usando a **medição PGM** (não a medição ótima geral). A PGM **não** é a medição
+  ótima neste problema: no arranjo natural a diagonal de √G não é constante (certificado com
+  bolas Arb em 26 valores de q; experimento D1, pré-registro 333c835, resultado b173d8a), e
+  pelo critério de Sasaki et al. (Phys. Rev. A 58, 146 (1998); ver Mochon, Phys. Rev. A 73,
+  032328 (2006)) isso equivale a a PGM não ser ótima. O D1 **não** faz parte da prova;
 - comparação entre os 180 arranjos dos mesmos pesos.
 
 "Nos testes realizados" e nesta prova, isto **não** é um resultado de segurança criptográfica.
@@ -426,13 +435,13 @@ admissíveis, sem chave duplicada. Detalhes no STATUS.md e no commit do T2.
 7. **Reprodução.** Rodar os 7 scripts num ambiente limpo com python-flint 0.9.0 e conferir as
    linhas `RESULTADO`.
 
-## 11. Estado das conferências (atualizado em 04/12/2026)
+## 11. Estado das conferências (atualizado em 16/12/2026)
 
 | Item | Estado | Onde |
 |---|---|---|
 | 1 — Definições (Gram, PGM) | Conferido por revisor humano (01/12/2026, por e-mail) | STATUS.md |
 | 2 — Classes | Confirmado de forma exata por cálculo independente e cego (K1) — **não é auditoria humana** | `auditoria/COMPARACAO_C1b.md` |
 | 3 — Coeficientes exatos | c₁ (K2), α_X (K4) e T11 (K3) confirmados de forma exata por cálculo independente e cego com IA — **não é auditoria humana**. K3 por protocolo pré-registrado (fa5509b), rota espectral diferente da original, com desvio de procedimento registrado | `auditoria/COMPARACAO_C1b.md`, `auditoria/COMPARACAO_K3.md` |
-| 4 — Analiticidade | Sem auditoria humana; removibilidade (seção 4.1) e série binomial (seção 4.3) escritas por extenso em 04/12/2026, com revisões externas por IA | este mapa |
+| 4 — Analiticidade | Sem auditoria humana; removibilidade (seção 4.1) e série binomial (seção 4.3) escritas por extenso em 04/12/2026, com revisões externas por IA (Gemini) | este mapa |
 | 5, 6 — Cobertura e aritmética intervalar | Sem auditoria | — |
-| 7 — Reprodução em ambiente limpo | Não feita | — |
+| 7 — Reprodução em ambiente limpo | **Feita em 14/12/2026**: 7/7 scripts reproduzidos em ambiente conda novo (Python 3.14.6, python-flint 0.9.0, FLINT 3.6.0); diferenças só nas linhas de tempo. Mesma máquina — **não é auditoria humana** | `reproducao/REPRODUCAO_L1.md` (7e42b0f) |

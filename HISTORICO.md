@@ -4,8 +4,17 @@ Autor: Jayme Rodini Filho (ORCID 0009-0001-6018-1507)
 
 ## 1. O que é esta cópia
 
-Este repositório público é uma **cópia do estado** do repositório de trabalho privado no
-commit `d2776219d4b364b655466282646fa59294dd4e8f` (14/12/2026), exportada com `git archive`.
+Este repositório público é uma **cópia do estado** do repositório de trabalho privado:
+- v1.0.0 e v1.0.1: commit `d2776219d4b364b655466282646fa59294dd4e8f` (14/12/2026), exportado com
+  `git archive`;
+- **v1.0.2**: commit `2d71a70033ec13cccd43841e2bbe526b658df94b` (16/12/2026). Mudanças em relação
+  à v1.0.1, conferidas com `git diff --name-status` (nenhum arquivo foi apagado):
+  - alterados: `MAPA_DA_PROVA_L1.md`, `STATUS.md`;
+  - novos: `experimentos/D1_diagonal_sqrtG/PROTOCOLO_D1.md`,
+    `experimentos/D1_diagonal_sqrtG/d1_diagonal_sqrtG.py`,
+    `resultados/D1_diagonal_sqrtG/relatorio_D1.txt`, `resultados/D1_diagonal_sqrtG/resumo_D1.json`,
+    `verifica_tudo.py`.
+  Nesta versão os arquivos públicos README.md, HISTORICO.md e CITATION.cff também foram atualizados.
 
 - Foi deixado de fora **1 arquivo**: o rascunho do manuscrito (ainda não submetido).
 - Nada mais foi alterado.
@@ -32,6 +41,14 @@ script, no commit `d2776219` e nesta cópia pública. Ou seja, os scripts não m
 | 6 | scripts/L1_forte14_certificada.py | 67f354f | bb239505b70846388d0aae136b11010fa00cd5dc |
 | 7 | scripts/L1_meio_certificado.py | 00de3f2 | cbfd4ea5d8158795fafdde535babffa70344875e |
 
+Script suplementar (não faz parte da prova), desde a v1.0.2:
+
+| — | Script | Commit original | Blob id |
+|---|---|---|---|
+| D1 | experimentos/D1_diagonal_sqrtG/d1_diagonal_sqrtG.py | b173d8a | af4fe48a1b4afe9cf406de1bdd1fba6aa5734e52 |
+
+O `verifica_tudo.py` faz esta conferência automaticamente (`python verifica_tudo.py --integrity-only`).
+
 Como conferir (na raiz desta cópia, depois de clonar):
 
 ```
@@ -57,9 +74,11 @@ scripts são os mesmos, use o blob id da seção 2, que não depende do fim de l
 
 ## English summary
 
-This public repository is a snapshot of the private working repository at commit
-`d2776219d4b364b655466282646fa59294dd4e8f` (14 Dec 2026). One file was left out (the
-unsubmitted manuscript draft); nothing else was changed. The full history is not public
+This public repository is a snapshot of the private working repository: commit
+`d2776219d4b364b655466282646fa59294dd4e8f` (14 Dec 2026) for v1.0.0/v1.0.1, and commit
+`2d71a70033ec13cccd43841e2bbe526b658df94b` (16 Dec 2026) for v1.0.2, which adds the supplementary
+experiment D1 and `verifica_tudo.py`. One file was left out (the unsubmitted manuscript draft);
+nothing else was changed. The full history is not public
 because it contains personal notes about contacts with third parties; it is available to
 the editor and referees on request (as a `git bundle`).
 

@@ -2,7 +2,7 @@
 
 Autor da ideia e do projeto: **Jayme Rodini Filho** (ORCID 0009-0001-6018-1507)
 Código e análises escritos com Claude (Anthropic).
-Atualizado em: 14/12/2026 (auditoria por pacotes, K3, E1/E1b, rascunho do artigo, reprodução em ambiente limpo).
+Atualizado em: 16/12/2026 (repositório público com DOI). Versão de 14/12/2026: auditoria por pacotes, K3, E1/E1b, rascunho do artigo, reprodução em ambiente limpo.
 Versão anterior: 02/12/2026 (consolidação após T6 + T6b).
 
 ---
@@ -112,6 +112,21 @@ relatório E1 `fe27f81` · rascunho do artigo `fe19567` · item 7 `7e42b0f`
   o E1 não é certificado nem prova, não cria segunda cadeia de certificados e não
   depende da auditoria; por isso foi feito como exploratório, declarado aqui.
 
+## 2d. Repositório público (16/12/2026)
+
+- GitHub: https://github.com/filhojayme01-bit/PONTE_FOURIER (público).
+- Conteúdo: cópia do estado do commit privado `d2776219`, exportada com `git archive`, sem o
+  rascunho do manuscrito; mais README.md, CITATION.cff, LICENSE (MIT para código, CC BY 4.0
+  para o resto) e HISTORICO.md.
+- O histórico privado não foi publicado (notas de contato com terceiros); pode ser entregue
+  ao editor e aos revisores como `git bundle`.
+- Os 7 scripts da prova têm o mesmo blob id do Git nos commits originais, em `d2776219` e na
+  cópia pública (conferido em 16/12/2026; tabela em HISTORICO.md).
+- Zenodo: v1.0.0 **falhou** (CITATION.cff com duas licenças; o Zenodo aceita uma) e não tem
+  DOI. v1.0.1 (só o CITATION.cff corrigido) arquivada:
+  - DOI da versão v1.0.1 (usar no artigo): **10.5281/zenodo.25290851**
+  - DOI de todas as versões: 10.5281/zenodo.25290850
+
 ---
 
 ## 3. O que vale (nos casos testados)
@@ -201,8 +216,8 @@ Calendário:
 - 16/12/2026: lembrete ao revisor do Pacote A;
 - 18/12/2026: lembrete ao revisor do Pacote B;
 - 23/12/2026: decisão — sem resposta, submeter assim mesmo;
-- antes de submeter: repositório público com DOI; tabela de reprodutibilidade
-  (`reproducao/REPRODUCAO_L1.md`, seção 8) no artigo.
+- repositório público com DOI: **feito em 16/12/2026** (seção 2d);
+- tabela de reprodutibilidade no artigo: feita (seção 6b do rascunho).
 
 **Não fazer antes da auditoria do Lema 1:** certificado da medição ótima, outra
 família de ruído, T5 (mapa 2D ρ, τ — em espera), prova de d = 4. Motivo: não acumular
@@ -245,3 +260,4 @@ uma segunda cadeia complexa de certificados enquanto a primeira aguarda auditori
 - 10/12/2026: E1 + E1b (d = 4, 5) exploratorios, pre-registrados, fora da prova (f843b3c, 95c9d8c, 7c53ec8, fe27f81). Nao e prova.
 - 10/12/2026: decisao de submeter a Experimental Mathematics para ter revisao humana por pares, com declaracao transparente do uso de IA.
 - 14/12/2026: rascunho do artigo no Git (fe19567). Item 7 do MAPA: reproducao em ambiente limpo, 7/7 scripts reproduzidos, diferencas so na linha de tempo (7e42b0f; reproducao/REPRODUCAO_L1.md).
+- 16/12/2026: repositorio publico (GitHub filhojayme01-bit/PONTE_FOURIER), copia de d2776219 sem o rascunho do artigo; blob ids dos 7 scripts conferidos. Zenodo: v1.0.0 falhou (licenca dupla no CITATION.cff); v1.0.1 DOI 10.5281/zenodo.25290851 (todas as versoes: 10.5281/zenodo.25290850).
