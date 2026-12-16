@@ -1,0 +1,9 @@
+# script: scripts\L1_ponta_forte.py
+# HEAD: af9630e  tag: congela-L1-T6
+# versoes: {"python": "3.14.6", "python_flint": "0.9.0", "FLINT": "3.6.0", "mpmath": "1.3.0", "sistema": "Windows-11-10.0.26300-SP0"}
+# inicio: 20261214_114503
+
+Traceback (most recent call last):
+  File "C:\Users\filho\REPRO_L1\scripts\L1_ponta_forte.py", line 57, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'

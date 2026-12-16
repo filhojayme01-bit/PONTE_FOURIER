@@ -1,0 +1,21 @@
+{
+  "script": "scripts\\L1_cauda_certificada.py",
+  "sha256_script": "b27e87eb0f255a2f794823e9247c139eb17af3aa1988bf51f8dd3920598a6a13",
+  "script_inalterado": true,
+  "HEAD": "af9630e",
+  "tag": "congela-L1-T6",
+  "codigo_saida": 0,
+  "tempo_s": 83.62,
+  "versoes": {
+    "python": "3.14.6",
+    "python_flint": "0.9.0",
+    "FLINT": "3.6.0",
+    "mpmath": "1.3.0",
+    "sistema": "Windows-11-10.0.26300-SP0"
+  },
+  "resultados_diferentes_do_commit": [
+    "M resultados/L1_cauda/relatorio.txt"
+  ],
+  "resultado": "RESULTADO: L1 ponta forte FECHADO - g(q) > 0 em (0, 1/4] (C1..C7 passaram)",
+  "log": "C:\\Users\\filho\\REPRO_L1_ferramentas\\logs\\L1_cauda_certificada_20261214_114723.log"
+}

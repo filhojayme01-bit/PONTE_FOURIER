@@ -1,0 +1,225 @@
+{
+ "d": 3,
+ "resultado": "PORTAO OK",
+ "grade": [
+  "1e-3",
+  "1e-4",
+  "1e-5",
+  "1e-6",
+  "1e-8",
+  "1e-10",
+  "1e-12"
+ ],
+ "classes": [
+  {
+   "classe": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    3
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.1049191011109583835892622",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.1049191011109583835892622",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    1,
+    3,
+    2,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.1049191011109583835892622",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    2,
+    1,
+    2,
+    3
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.2222222222223822222222218",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    2,
+    1,
+    3,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.2222222222223822222222218",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    2,
+    2,
+    1,
+    3
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.2442265585763339508324824",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    1
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 7,
+   "c": "0.2222222222223703703703709",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    2,
+    3,
+    1,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.2442265585763339508324824",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    3,
+    1,
+    2,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.2222222222223822222222218",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    1,
+    3,
+    2,
+    1,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.2442265585763339508324824",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    2,
+    1,
+    1,
+    2,
+    3
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.3078144015856343568807445",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    2,
+    1,
+    1,
+    3,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.3078144015856343568807445",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    2,
+    1,
+    2,
+    1,
+    3
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.4444444444448148148148138",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    2,
+    1,
+    3,
+    1,
+    2
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.4444444444448148148148138",
+   "nota": "7 pontos"
+  },
+  {
+   "classe": [
+    0,
+    2,
+    2,
+    1,
+    1,
+    3
+   ],
+   "estado": "ASSINTOTICA-POSITIVA",
+   "k": 1,
+   "c": "0.3078144015856343568807445",
+   "nota": "7 pontos"
+  }
+ ]
+}

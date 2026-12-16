@@ -1,0 +1,21 @@
+t6b_medicao_otima_q_pequeno.py — Jayme Rodini Filho (com Claude/Anthropic)
+Python 3.14.6 | mpmath 1.3.0 | dps = 100 | TOL = 1e-80
+Teste numerico pre-registrado — NAO e prova; nao substitui auditoria.
+
+Classes: 16 (concorrentes: 15)
+
+Controle C1 em q = 1e-3 (metodo novo x metodo do T6):
+    maior diferenca de piso (novo x T6) = 2.66e-98; pontos S2 = 15 de 15 -> OK
+  controle feito (126 s)
+  q = 1e-5    feito (128 s)
+  q = 1e-4    feito (131 s)
+
+S1 (sanidade, piso >= P_PGM): violacoes = 0
+C1 (controle em q = 1e-3): OK
+S2 (confirmados): 30 de 30
+S3 (contraexemplos): 0
+S4 (inconclusivos): 0
+Maior largura teto - piso em q = 1e-5 e 1e-4: 6.0e-90
+
+Tempo total: 131 s
+RESULTADO: PASSOU nos testes realizados (30/30 pontos S2 em q = 1e-5 e 1e-4) — nao e prova e nao substitui auditoria

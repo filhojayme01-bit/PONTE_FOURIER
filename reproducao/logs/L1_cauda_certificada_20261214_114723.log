@@ -1,0 +1,38 @@
+# script: scripts\L1_cauda_certificada.py
+# HEAD: af9630e  tag: congela-L1-T6
+# versoes: {"python": "3.14.6", "python_flint": "0.9.0", "FLINT": "3.6.0", "mpmath": "1.3.0", "sistema": "Windows-11-10.0.26300-SP0"}
+# inicio: 20261214_114723
+
+L1_cauda_certificada   r = 1/4   prec = 256 bits
+arcos aceitos no semicirculo superior: 14033 (profundidade max 6); arcos com falha: 0
+NAT: sup|S1|<=1.2515e-01  sup|c2|<=7.7047e-01  sup|c3|<=1.7467e-02  sup|a|<=5.0262e-01  sup|b|<=3.8408e-01  sup|den|<=1.1606e+00
+CON: sup|S1|<=1.2515e-01  sup|c2|<=7.7050e-01  sup|c3|<=1.7456e-02  sup|a|<=5.0271e-01  sup|b|<=3.8325e-01  sup|den|<=1.1607e+00
+H = max|g - T11| no circulo |q|=1/4  <=  9.9959e-06
+C2: 4*sup|c2| + sup|c3| = 3.0995  (precisa < 4)
+C5: sup|a-10/3| + 2 sup|b-1| = 1.2709  (precisa < 5.3333)
+C7: cota inferior de g(q)/q^7 em (0, 1/4]  >=  0.048793
+C1: PASSOU
+C2: PASSOU
+C3: PASSOU
+C4: PASSOU
+C5: PASSOU
+C6: PASSOU
+C7: PASSOU
+--- conferencias numericas (NAO fazem parte da prova) ---
+q=0.05: g(formula analitica)=1.80370751348359e-10   g(raiz PSD por autovetores)=1.80370751348359e-10
+q=0.15: g(formula analitica)=4.34722841916680e-7   g(raiz PSD por autovetores)=4.3472284191668e-7
+q=0.24: g(formula analitica)=1.28296477480348e-5   g(raiz PSD por autovetores)=1.28296477480348e-5
+coef q^0 : integral de Cauchy =  1.60937103314e-41   exato = 0
+coef q^1 : integral de Cauchy = -1.32180761941e-41   exato = 0
+coef q^2 : integral de Cauchy = -2.57012589248e-40   exato = 0
+coef q^3 : integral de Cauchy = -9.25659229825e-41   exato = 0
+coef q^4 : integral de Cauchy = -1.13468671785e-39   exato = 0
+coef q^5 : integral de Cauchy = -5.22251858461e-38   exato = 0
+coef q^6 : integral de Cauchy =  5.61430005524e-38   exato = 0
+coef q^7 : integral de Cauchy =     0.222222222222   exato = 0.222222222222
+coef q^8 : integral de Cauchy =     0.148148148148   exato = 0.148148148148
+coef q^9 : integral de Cauchy =     0.518518518519   exato = 0.518518518519
+coef q^10: integral de Cauchy =    -0.362139917695   exato = -0.362139917695
+coef q^11: integral de Cauchy =     -1.02331961591   exato = -1.02331961591
+tempo: 83.5 s
+RESULTADO: L1 ponta forte FECHADO - g(q) > 0 em (0, 1/4] (C1..C7 passaram)

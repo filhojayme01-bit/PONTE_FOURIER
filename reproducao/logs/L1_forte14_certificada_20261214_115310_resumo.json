@@ -1,0 +1,23 @@
+{
+  "script": "scripts\\L1_forte14_certificada.py",
+  "sha256_script": "551d464dd831a6a73a8948a9dc1673dc649a49e277bf9e5d6051a6884a739059",
+  "script_inalterado": true,
+  "HEAD": "af9630e",
+  "tag": "congela-L1-T6",
+  "codigo_saida": 0,
+  "tempo_s": 225.02,
+  "versoes": {
+    "python": "3.14.6",
+    "python_flint": "0.9.0",
+    "FLINT": "3.6.0",
+    "mpmath": "1.3.0",
+    "sistema": "Windows-11-10.0.26300-SP0"
+  },
+  "resultados_diferentes_do_commit": [
+    "M resultados/L1_cauda/relatorio.txt",
+    " M resultados/L1_forte/relatorio_forte14.txt",
+    " M resultados/L1_fraca/tabela_p2.txt"
+  ],
+  "resultado": "RESULTADO: ponta forte FECHADA para as 14 classes - g_X > 0 em (0, q0_X], menor q0_X = 0.200000",
+  "log": "C:\\Users\\filho\\REPRO_L1_ferramentas\\logs\\L1_forte14_certificada_20261214_115310.log"
+}

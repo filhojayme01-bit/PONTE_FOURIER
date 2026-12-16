@@ -1,0 +1,113 @@
+L1_reproducao_independente_v2.py — Jayme Rodini Filho (com Claude/Anthropic)
+Python 3.14.6 | mpmath 1.3.0 | dps = 80
+CONFERENCIA NUMERICA em grade — NAO e certificado; nao substitui auditoria humana.
+
+R1: 180 arranjos, 16 classes, tamanhos [6, 6, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12] -> OK
+  q = 1e-5    feito (9 s)
+  q = 1e-4    feito (12 s)
+  q = 1e-3    feito (14 s)
+  q = 0.01    feito (15 s)
+  q = 0.05    feito (16 s)
+  q = 0.1     feito (17 s)
+  q = 0.15    feito (18 s)
+  q = 0.2     feito (19 s)
+  q = 0.25    feito (20 s)
+  q = 0.3     feito (21 s)
+  q = 0.35    feito (22 s)
+  q = 0.4     feito (23 s)
+  q = 0.45    feito (24 s)
+  q = 0.5     feito (25 s)
+  q = 0.55    feito (25 s)
+  q = 0.6     feito (26 s)
+  q = 0.65    feito (27 s)
+  q = 0.7     feito (28 s)
+  q = 0.75    feito (29 s)
+  q = 0.8     feito (30 s)
+  q = 0.85    feito (31 s)
+  q = 0.8765  feito (32 s)
+  q = 0.9     feito (33 s)
+  q = 0.93    feito (34 s)
+  q = 0.95    feito (35 s)
+  q = 0.97    feito (35 s)
+  q = 0.985   feito (37 s)
+
+R2: maior diferenca de P dentro de uma classe = 5.22e-76; erros no caminho espectral: 0 -> OK
+R3 (a) espectral x Cayley-Hamilton: maior diferenca = 1.89e-76 -> OK
+R3 (b) definicao: |S*S-G| max = 1.25e-77; |S-S^H| max = 1.09e-77; menores lideres falhos = 0 -> OK
+R3 (c) F com exatamente 1 raiz > sqrt(3): falhas = 0 de 432 -> OK
+R3: erros de execucao = 0 -> OK
+    diagnostico mpmath.sqrtm (nao reprova): convergiu em 417 de 432; nao convergiu em 15; maior diferenca onde convergiu = 1.37e-76
+R4: 405 valores de g calculados (esperado 405); g <= 0 em 0 -> OK
+
+R5 (a) classe dominante (0, 1, 2, 2, 3, 1):
+    (g/q^7)/(2/9) em q=1e-4 = 1.00006669 -> OK
+R5 (b) outras 14 classes, g/q em q=1e-5 comparado com (2/9)(sqrt(R)-4):
+    (0, 1, 1, 2, 2, 3): g/q = 0.1049185085  ~ R = 20 (erro rel. 5.65e-6) -> OK
+    (0, 1, 1, 2, 3, 2): g/q = 0.1049185085  ~ R = 20 (erro rel. 5.65e-6) -> OK
+    (0, 1, 1, 3, 2, 2): g/q = 0.1049185085  ~ R = 20 (erro rel. 5.65e-6) -> OK
+    (0, 1, 2, 1, 2, 3): g/q = 0.2222238222  ~ R = 25 (erro rel. 7.2e-6) -> OK
+    (0, 1, 2, 1, 3, 2): g/q = 0.2222238222  ~ R = 25 (erro rel. 7.2e-6) -> OK
+    (0, 1, 2, 2, 1, 3): g/q = 0.244228154  ~ R = 26 (erro rel. 6.53e-6) -> OK
+    (0, 1, 2, 3, 1, 2): g/q = 0.244228154  ~ R = 26 (erro rel. 6.53e-6) -> OK
+    (0, 1, 3, 1, 2, 2): g/q = 0.2222238222  ~ R = 25 (erro rel. 7.2e-6) -> OK
+    (0, 1, 3, 2, 1, 2): g/q = 0.244228154  ~ R = 26 (erro rel. 6.53e-6) -> OK
+    (0, 2, 1, 1, 2, 3): g/q = 0.3078162917  ~ R = 29 (erro rel. 6.14e-6) -> OK
+    (0, 2, 1, 1, 3, 2): g/q = 0.3078162917  ~ R = 29 (erro rel. 6.14e-6) -> OK
+    (0, 2, 1, 2, 1, 3): g/q = 0.444448148  ~ R = 36 (erro rel. 8.33e-6) -> OK
+    (0, 2, 1, 3, 1, 2): g/q = 0.444448148  ~ R = 36 (erro rel. 8.33e-6) -> OK
+    (0, 2, 2, 1, 1, 3): g/q = 0.3078162917  ~ R = 29 (erro rel. 6.14e-6) -> OK
+R5 (c) ponta fraca, g/(c2 p^2) em q=0,985:
+    p = 1.32453e-8
+    (0, 1, 1, 2, 2, 3): c2 = 0.35185185, razao = 1.0 -> OK
+    (0, 1, 1, 2, 3, 2): c2 = 0.12962963, razao = 0.9999999886 -> OK
+    (0, 1, 1, 3, 2, 2): c2 = 0.2962963, razao = 1.0 -> OK
+    (0, 1, 2, 1, 2, 3): c2 = 0.5, razao = 1.0 -> OK
+    (0, 1, 2, 1, 3, 2): c2 = 0.46296296, razao = 1.000000001 -> OK
+    (0, 1, 2, 2, 1, 3): c2 = 0.68518519, razao = 1.000000002 -> OK
+    (0, 1, 2, 2, 3, 1): c2 = 0.12962963, razao = 1.000000011 -> OK
+    (0, 1, 2, 3, 1, 2): c2 = 0.51851852, razao = 1.0 -> OK
+    (0, 1, 3, 1, 2, 2): c2 = 0.57407407, razao = 1.000000003 -> OK
+    (0, 1, 3, 2, 1, 2): c2 = 0.46296296, razao = 0.9999999992 -> OK
+    (0, 2, 1, 1, 2, 3): c2 = 0.68518519, razao = 0.9999999984 -> OK
+    (0, 2, 1, 1, 3, 2): c2 = 0.57407407, razao = 0.9999999974 -> OK
+    (0, 2, 1, 2, 1, 3): c2 = 1.2407407, razao = 1.0 -> OK
+    (0, 2, 1, 3, 1, 2): c2 = 1.1851852, razao = 1.0 -> OK
+    (0, 2, 2, 1, 1, 3): c2 = 0.7962963, razao = 1.0 -> OK
+R5: OK
+
+Menor g por classe no trecho do meio da grade (q de 0,2 a 0,8765) — so para comparacao:
+    (0, 1, 1, 2, 2, 3): min g = 0.005212342 em q = 0.8765
+    (0, 1, 1, 2, 3, 2): min g = 0.0017394739 em q = 0.8765
+    (0, 1, 1, 3, 2, 2): min g = 0.0043969636 em q = 0.8765
+    (0, 1, 2, 1, 2, 3): min g = 0.0076176683 em q = 0.8765
+    (0, 1, 2, 1, 3, 2): min g = 0.0071205515 em q = 0.8765
+    (0, 1, 2, 2, 1, 3): min g = 0.010440715 em q = 0.8765
+    (0, 1, 2, 2, 3, 1): min g = 3.4340688e-6 em q = 0.2
+    (0, 1, 2, 3, 1, 2): min g = 0.0078848235 em q = 0.8765
+    (0, 1, 3, 1, 2, 2): min g = 0.0088786924 em q = 0.8765
+    (0, 1, 3, 2, 1, 2): min g = 0.0070283348 em q = 0.8765
+    (0, 2, 1, 1, 2, 3): min g = 0.010171548 em q = 0.8765
+    (0, 2, 1, 1, 3, 2): min g = 0.0085155637 em q = 0.8765
+    (0, 2, 1, 2, 1, 3): min g = 0.018611431 em q = 0.8765
+    (0, 2, 1, 3, 1, 2): min g = 0.017828952 em q = 0.8765
+    (0, 2, 2, 1, 1, 3): min g = 0.011913275 em q = 0.8765
+
+Diagnostico: mpmath.sqrtm nao convergiu (nao reprova) (15):
+    q=1e-5 (0, 1, 1, 2, 2, 3): NoConvergence('')
+    q=1e-5 (0, 1, 1, 2, 3, 2): NoConvergence('')
+    q=1e-5 (0, 1, 1, 3, 2, 2): NoConvergence('')
+    q=1e-5 (0, 1, 2, 1, 2, 3): NoConvergence('')
+    q=1e-5 (0, 1, 2, 1, 3, 2): NoConvergence('')
+    q=1e-5 (0, 1, 2, 2, 1, 3): NoConvergence('')
+    q=1e-5 (0, 1, 2, 2, 3, 1): NoConvergence('')
+    q=1e-5 (0, 1, 2, 3, 2, 1): NoConvergence('')
+    q=1e-5 (0, 1, 3, 1, 2, 2): NoConvergence('')
+    q=1e-5 (0, 1, 3, 2, 1, 2): NoConvergence('')
+    q=1e-5 (0, 2, 1, 1, 2, 3): NoConvergence('')
+    q=1e-5 (0, 2, 1, 1, 3, 2): NoConvergence('')
+    q=1e-5 (0, 2, 1, 3, 1, 2): NoConvergence('')
+    q=1e-5 (0, 2, 2, 1, 1, 3): NoConvergence('')
+    q=1e-4 (0, 1, 1, 2, 3, 2): NoConvergence('')
+
+Tempo total: 37 s
+RESULTADO: PASSOU (R1-R5) — conferencia numerica em grade, nao e certificado

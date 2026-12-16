@@ -1,0 +1,22 @@
+{
+  "script": "scripts\\L1_forte_tabela.py",
+  "sha256_script": "c84c3a8e9a0f360e1a27ac3b559660c1b3da86e7f24d1bfaff177b2ba9f3b4b4",
+  "script_inalterado": true,
+  "HEAD": "af9630e",
+  "tag": "congela-L1-T6",
+  "codigo_saida": 0,
+  "tempo_s": 0.16,
+  "versoes": {
+    "python": "3.14.6",
+    "python_flint": "0.9.0",
+    "FLINT": "3.6.0",
+    "mpmath": "1.3.0",
+    "sistema": "Windows-11-10.0.26300-SP0"
+  },
+  "resultados_diferentes_do_commit": [
+    "M resultados/L1_cauda/relatorio.txt",
+    " M resultados/L1_fraca/tabela_p2.txt"
+  ],
+  "resultado": "RESULTADO: tabela assintotica ponta forte OK - 15 concorrentes com 1o termo > 0 (14 em q^1, 1 em q^7); NAO e' certificacao da ponta",
+  "log": "C:\\Users\\filho\\REPRO_L1_ferramentas\\logs\\L1_forte_tabela_20261214_115204.log"
+}

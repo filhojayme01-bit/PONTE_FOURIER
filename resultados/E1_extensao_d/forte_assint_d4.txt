@@ -1,0 +1,9 @@
+E1b_forte_assintotica   d = 4   N = 8   dps = (250, 320)   q = 1e-3 ... 1e-12
+(conferencia numerica de alta precisao; nao e' certificado)
+classes concorrentes: 317   ASSINTOTICA-POSITIVA: 317
+expoente k de g ~ c q^k (quantas classes; menor c):
+  k =  1:  302 classes   menor c = 0.0732807673727441   em (0, 1, 1, 2, 3, 4, 3, 2)
+  k =  4:   14 classes   menor c = 0.187215843741921   em (0, 1, 2, 2, 4, 3, 3, 1)
+  k = 14:    1 classes   menor c = 0.230969883128026   em (0, 1, 2, 3, 3, 4, 2, 1)
+tempo: 56.7 s
+RESULTADO E1b d=4: PASSA (todas as classes com g ~ c q^k, c > 0, nos pontos testados)

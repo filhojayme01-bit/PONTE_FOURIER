@@ -1,0 +1,8 @@
+E1_fraca_exata   d = 4   N = 8   (experimento exploratorio; nao e' prova)
+classes (modulo D_8): 318   concorrentes: 317
+alpha_X > 0: 317    alpha_X = 0 (empate exato): 0    alpha_X < 0: 0
+natural (0, 1, 2, 3, 4, 3, 2, 1): sinal 0 (deve ser 0)
+menor alpha_X > 0 ~ 0.0397524355826  (base z: ['7/16', '-9/32', '0', '9/32'])
+  classes com esse minimo: (0, 1, 1, 2, 3, 4, 3, 2), (0, 1, 2, 3, 3, 4, 2, 1)
+tempo: 0.1 s
+RESULTADO E1.1 d=4: PASSA nesta ordem (todas as concorrentes com alpha > 0)

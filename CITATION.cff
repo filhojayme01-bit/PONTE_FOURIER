@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "PONTE_FOURIER - Lemma 1: a rearrangement inequality for the pretty good measurement, d = 3 states on N = 6 frequencies (computer-assisted proof)"
+type: software
+authors:
+  - family-names: "Rodini Filho"
+    given-names: "Jayme"
+    orcid: "https://orcid.org/0009-0001-6018-1507"
+    email: "jayme@logosphotonics.com.br"
+    affiliation: "Independent researcher, Curitiba, Brazil"
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - pretty good measurement
+  - square-root measurement
+  - quantum state discrimination
+  - rearrangement inequality
+  - computer-assisted proof
+  - ball arithmetic
+  - Arb
+  - validated numerics

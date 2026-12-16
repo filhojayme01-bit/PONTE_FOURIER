@@ -1,0 +1,9 @@
+E1_fraca_exata   d = 3   N = 6   (experimento exploratorio; nao e' prova)
+classes (modulo D_6): 16   concorrentes: 15
+alpha_X > 0: 15    alpha_X = 0 (empate exato): 0    alpha_X < 0: 0
+natural (0, 1, 2, 3, 2, 1): sinal 0 (deve ser 0)
+menor alpha_X > 0 ~ 0.12962962963  (base z: ['7/54', '0'])
+  classes com esse minimo: (0, 1, 1, 2, 3, 2), (0, 1, 2, 2, 3, 1)
+PORTAO d=3 (16 classes, so natural zero, minimo 7/54 nas 2 classes certas): PASSOU
+tempo: 0.0 s
+RESULTADO E1.1 d=3: PORTAO OK

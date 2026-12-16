@@ -1,0 +1,9 @@
+E1b_forte_assintotica   d = 3   N = 6   dps = (250, 320)   q = 1e-3 ... 1e-12
+(conferencia numerica de alta precisao; nao e' certificado)
+classes concorrentes: 15   ASSINTOTICA-POSITIVA: 15
+expoente k de g ~ c q^k (quantas classes; menor c):
+  k =  1:   14 classes   menor c = 0.104919101110958   em (0, 1, 1, 2, 3, 2)
+  k =  7:    1 classes   menor c = 0.22222222222237   em (0, 1, 2, 2, 3, 1)
+PORTAO d=3 (dominante k=7, c=2/9; 14 classes k=1, c=(2/9)(sqrt R - 4), R = 20,25,26,29,36): PASSOU
+tempo: 1.0 s
+RESULTADO E1b d=3: PORTAO OK
