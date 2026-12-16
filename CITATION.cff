@@ -8,10 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0001-6018-1507"
     email: "jayme@logosphotonics.com.br"
     affiliation: "Independent researcher, Curitiba, Brazil"
-version: "1.0.0"
-license:
-  - MIT
-  - CC-BY-4.0
+version: "1.0.1"
+license: MIT
 keywords:
   - pretty good measurement
   - square-root measurement
