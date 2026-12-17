@@ -2,7 +2,7 @@
 
 Autor da ideia e do projeto: **Jayme Rodini Filho** (ORCID 0009-0001-6018-1507)
 Código e análises escritos com Claude (Anthropic).
-Atualizado em: 16/12/2026 (repositório público com DOI). Versão de 14/12/2026: auditoria por pacotes, K3, E1/E1b, rascunho do artigo, reprodução em ambiente limpo.
+Atualizado em: 17/12/2026 (v1.0.2, D1 e encerramento da frente). Antes: 16/12/2026 (repositório público com DOI). Versão de 14/12/2026: auditoria por pacotes, K3, E1/E1b, rascunho do artigo, reprodução em ambiente limpo.
 Versão anterior: 02/12/2026 (consolidação após T6 + T6b).
 
 ---
@@ -77,6 +77,7 @@ brinquedo**. Não é uma consequência demonstrada para o esquema criptográfico
 | Item 7 | Reprodução em ambiente limpo (7 scripts do Lema 1) | PASSOU | 7/7 reproduzidos; diferenças só nas linhas de tempo. Seção 2b |
 | E1 | Extensão para d = 4, 5 (exploratório) | PASSOU (exploratório) | Portões d = 3 OK; ponta fraca exata passa em d = 4 e 5; grade numérica passa em d = 4. **Não é prova** |
 | E1b | Ponta forte exata de d = 4, q até 1e-12 (exploratório) | PASSOU (exploratório) | Portão d = 3 OK; d = 4 passa. **Não é prova** |
+| D1 | A PGM é a medição ótima para o arranjo natural? (d = 3, diagonal de √G) | PASSOU | Diagonal não constante nos 26 níveis testados; pelo critério de Sasaki, a PGM não é ótima nesses níveis. **Não faz parte da prova do Lema 1.** Commits `333c835`, `b173d8a` |
 
 Commits conhecidos: T0 `a45ba08` · T2b `eb719c1` · T3 `af6c0c5` · T4 `35f915e` ·
 Lema 1 `b6f7a82`, `783d194`, `9922e05`, `67f354f`, `e1ab2db`, `899c022`, `00de3f2` ·
@@ -124,8 +125,12 @@ relatório E1 `fe27f81` · rascunho do artigo `fe19567` · item 7 `7e42b0f`
   cópia pública (conferido em 16/12/2026; tabela em HISTORICO.md).
 - Zenodo: v1.0.0 **falhou** (CITATION.cff com duas licenças; o Zenodo aceita uma) e não tem
   DOI. v1.0.1 (só o CITATION.cff corrigido) arquivada:
-  - DOI da versão v1.0.1 (usar no artigo): **10.5281/zenodo.25290851**
+  - DOI da versão v1.0.1: **10.5281/zenodo.25290851**
   - DOI de todas as versões: 10.5281/zenodo.25290850
+- v1.0.2 (16/12/2026): acrescenta o D1 e o `verifica_tudo.py`. DOI:
+  **10.5281/zenodo.25296283**. A v1.0.1 fica como histórico.
+- 17/12/2026: `verifica_tudo.py --integrity-only` na pasta pública: integridade 8/8 OK
+  (só confere os arquivos, não refaz as contas).
 
 ---
 
@@ -195,7 +200,11 @@ relatório E1 `fe27f81` · rascunho do artigo `fe19567` · item 7 `7e42b0f`
   medido pelo σ_min do PNP_FRAME) **não foi encontrada** na busca feita; isso não
   prova que seja nova.
 
-## 8. Próximos passos (atualizado em 14/12/2026)
+## 8. Próximos passos (histórico até 14/12/2026; frente encerrada em 16/12/2026)
+
+**Decisão de 16/12/2026: frente encerrada.** Não haverá submissão a revista nem novos
+contatos com revisores. O calendário abaixo está cancelado e fica só como histórico.
+O Lema 1 continua **aguardando auditoria independente**.
 
 Sequência fixada em 02/12/2026:
 
@@ -261,3 +270,4 @@ uma segunda cadeia complexa de certificados enquanto a primeira aguarda auditori
 - 10/12/2026: decisao de submeter a Experimental Mathematics para ter revisao humana por pares, com declaracao transparente do uso de IA.
 - 14/12/2026: rascunho do artigo no Git (fe19567). Item 7 do MAPA: reproducao em ambiente limpo, 7/7 scripts reproduzidos, diferencas so na linha de tempo (7e42b0f; reproducao/REPRODUCAO_L1.md).
 - 16/12/2026: repositorio publico (GitHub filhojayme01-bit/PONTE_FOURIER), copia de d2776219 sem o rascunho do artigo; blob ids dos 7 scripts conferidos. Zenodo: v1.0.0 falhou (licenca dupla no CITATION.cff); v1.0.1 DOI 10.5281/zenodo.25290851 (todas as versoes: 10.5281/zenodo.25290850).
+- 17/12/2026: STATUS atualizado com a v1.0.2 (DOI 10.5281/zenodo.25296283), o D1 e o encerramento da frente (decisao de 16/12/2026).
